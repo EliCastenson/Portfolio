@@ -8,7 +8,9 @@ portfolio/
 ├── paddle.html     Pickleball paddle build log
 ├── rc-car.html     RC car build log
 ├── projects.html   All projects on a timeline, oldest first
-├── style.css       All styling (colors are at the top in :root)
+├── style.css       Base styling (colors are at the top in :root)
+├── refresh.css     The card-based look (fonts, header, cards, rounded photos); loaded after style.css
+├── refresh.js      Floating "Contents" button on project pages
 ├── script.js       Photo placeholders, Now printing panel, footer year
 ├── hero-printer.js The animated printer at the top of the home page
 ├── compare.js      Drag-to-compare overlays on the project pages
@@ -129,3 +131,10 @@ The top of the home page is the short version: intro, three results, the project
 Everything in depth lives in **The full story**, four panels that open on click: what I'm working on now,
 how each project builds up, how I approach a build, and everything I work with. Each project row also has
 a "Specs and progress" toggle. A link to `#now` (or any id inside a panel) opens that panel by itself.
+
+## The card-based look
+
+`refresh.css` holds the newer look: the Manrope font, the frosted header, project cards, rounded photos,
+and the centered layout. It loads after `style.css`, so removing its `<link>` line from a page brings back
+the earlier styling. Your portrait in About is `images/site/eli.jpg`; to swap it, upload a new photo with
+the same name (a 4:5 portrait works best).

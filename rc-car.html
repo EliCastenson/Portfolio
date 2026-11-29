@@ -15,8 +15,9 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=16">
+  <link rel="stylesheet" href="refresh.css?v=1">
 </head>
 <body>
 
@@ -24,11 +25,10 @@
   <div class="wrap">
     <a class="brand" href="index.html"><img src="favicon.svg" alt="">Eli Castenson</a>
     <nav class="nav" aria-label="Main">
-      <a href="index.html#projects">Projects</a>
+      <a href="index.html">Home</a>
+      <a href="index.html#projects" aria-current="page">Projects</a>
       <a href="projects.html">Timeline</a>
-      <a href="paddle.html">Paddle</a>
-      <a href="rc-car.html" aria-current="page">RC car</a>
-      <a href="index.html#contact">Contact</a>
+      <a href="index.html#about">About</a>
     </nav>
     <div class="hdr-contact">
       <a href="resume.pdf" data-resume hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 1.5h5.5L12.5 4.5v10h-8.5z" stroke-linejoin="round"/><path d="M9.5 1.5v3h3M6.5 8h4M6.5 10.5h4"/></svg><span>Resume</span></a>
@@ -293,5 +293,6 @@
 
 <script src="script.js?v=16" defer></script>
 <script src="compare.js?v=16" defer></script>
+<script src="refresh.js?v=1" defer></script>
 </body>
 </html>

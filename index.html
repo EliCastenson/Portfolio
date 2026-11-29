@@ -15,8 +15,9 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=16">
+  <link rel="stylesheet" href="refresh.css?v=1">
 </head>
 <body>
 
@@ -24,11 +25,10 @@
   <div class="wrap">
     <a class="brand" href="index.html"><img src="favicon.svg" alt="">Eli Castenson</a>
     <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
       <a href="#projects">Projects</a>
       <a href="projects.html">Timeline</a>
-      <a href="#now">Now printing</a>
       <a href="#about">About</a>
-      <a href="#contact">Contact</a>
     </nav>
     <div class="hdr-contact">
       <a href="resume.pdf" data-resume hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 1.5h5.5L12.5 4.5v10h-8.5z" stroke-linejoin="round"/><path d="M9.5 1.5v3h3M6.5 8h4M6.5 10.5h4"/></svg><span>Resume</span></a>
@@ -45,8 +45,9 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-text">
-        <h1>I build things that work in the real world, not just in CAD.</h1>
-        <p class="lede">I'm Eli Castenson, a senior at Indian Hill High School headed into mechanical engineering.</p>
+        <h1>Eli Castenson</h1>
+        <p class="hero-claim">I build things that work in the real world, not just in CAD.</p>
+        <p class="lede">I'm a senior at Indian Hill High School headed into mechanical engineering.</p>
         <p class="lede-2">I take projects from idea to finished part <strong>on my own</strong>: the research, the CAD in Fusion 360, the printing, and the testing. I've designed a <strong>pickleball paddle that holds up in real games</strong>, built an <strong>RC car from scratch that drives</strong>, and I'm now running an <strong>AP Research study on 3D printed gearboxes</strong>. When a part fails, I find out exactly why, and the next version is better for it.</p>
         <div class="actions">
           <a class="btn solid" href="#projects">See my projects</a>
@@ -85,70 +86,37 @@
   <!-- Projects -->
   <section id="projects">
     <div class="wrap">
-      <div class="proj-head"><h2>Projects</h2><a href="projects.html">See every project on a timeline</a></div>
-
-      <article class="proj">
-        <div class="proj-text">
-          <span class="state wip">In progress: testing version 2</span>
-          <h2><a href="paddle.html">3D printed pickleball paddle</a></h2>
-          <p>A flexible TPU honeycomb core between two PETG plates. The first versions flexed and split, so I traced both failures and fixed them. <strong>Result: two paddles that play real games, for about $12 of material each.</strong></p>
-          <details class="proj-more">
-            <summary>Specs and progress</summary>
-            <dl class="spec-list">
-              <dt>Size</dt><dd>14.2 &times; 6.9 in, 0.64 in thick</dd>
-              <dt>Materials</dt><dd>PETG, TPU, PETG-CF</dd>
-              <dt>Material cost</dt><dd>About $12 each</dd>
-            </dl>
-            <ol class="mini-process" aria-label="Process">
-              <li>Research</li><li>CAD</li><li>Print</li><li>Broke</li><li>Fixed</li><li>Played</li><li class="now">v2</li>
-            </ol>
-          </details>
-          <a class="btn" href="paddle.html">See the build</a>
-        </div>
-        <figure class="proj-media dimfig">
-          <img class="mat" src="images/compare/mine-pair.webp" alt="My two 3D printed pickleball paddles, PETG on the left and PETG-CF on the right">
-          <span class="lead" style="--x:31%;--y:34%"><span>PETG</span></span>
-          <span class="lead l" style="--x:69%;--y:34%"><span>PETG-CF</span></span>
-        </figure>
-      </article>
-
-      <article class="proj flip">
-        <div class="proj-text">
-          <span class="state wip">Driving, upgrading the drivetrain</span>
-          <h2><a href="rc-car.html">Custom RC car</a></h2>
-          <p>Built from the ground up for a Formula RC league idea in my engineering club. I rebuilt version 1 as separate, fastened parts and worked through camber, steering, and drivetrain failures. <strong>Result: it drives.</strong> Next is a stronger motor shaft adapter.</p>
-          <details class="proj-more">
-            <summary>Specs and progress</summary>
-            <dl class="spec-list">
-              <dt>Built from</dt><dd>3D printed PETG, heat-set inserts, M2 steel rod</dd>
-              <dt>Electronics</dt><dd>BLDC motor, ESC, servo, receiver, LiPo</dd>
-              <dt>Started</dt><dd>Winter 2025&ndash;26</dd>
-            </dl>
-            <ol class="mini-process" aria-label="Process">
-              <li>Research</li><li>CAD v1</li><li>Rebuild</li><li>Wheels</li><li>Drove</li><li class="now">Adapter</li><li class="todo">League</li>
-            </ol>
-          </details>
-          <a class="btn" href="rc-car.html">See the build</a>
-        </div>
-        <figure class="proj-media dimfig">
-          <img src="images/rc-car/card.jpg" alt="The custom RC car with its 3D printed chassis, suspension, and electronics" width="1200" height="900">
-          <span class="lead" style="--x:26%;--y:30%"><span>ESC</span></span>
-          <span class="lead" style="--x:46%;--y:49%"><span>20 kg steering servo</span></span>
-          <span class="lead" style="--x:51%;--y:64%"><span>Hand-bent M2 steering rods</span></span>
-        </figure>
-      </article>
-
-      <article class="proj">
-        <div class="proj-text">
-          <span class="state wip">In progress: IRB and method plan</span>
-          <h2><a href="#now">AP Research: printed gearboxes</a></h2>
-          <p>Most studies test one printed gearbox design by itself, so their results can't be compared. I'm designing a <strong>cycloidal and a planetary reducer, both exactly 7:1</strong>, and testing them on one rig for efficiency, backlash, and noise.</p>
-          <a class="btn" href="#now">See the research plan</a>
-        </div>
-        <figure class="proj-media dark">
-          <img src="images/ap-research/cycloidal.svg" alt="Animated diagram of my 7:1 cycloidal drive">
-        </figure>
-      </article>
+      <h2 class="center-h">Featured Projects</h2>
+      <div class="cards3">
+        <a class="pcard" href="paddle.html">
+          <span class="pcard-img"><img src="images/paddle/card.jpg" alt="My 3D printed pickleball paddle" loading="lazy"></span>
+          <span class="pcard-body">
+            <span class="pcard-label">Personal project &middot; In progress</span>
+            <span class="pcard-title">3D Printed Pickleball Paddle</span>
+            <span class="pcard-sub">A TPU honeycomb core between PETG plates. Two paddles that hold up in real games, for about $12 of material each.</span>
+            <span class="pcard-more">View More <span aria-hidden="true">&rarr;</span></span>
+          </span>
+        </a>
+        <a class="pcard" href="rc-car.html">
+          <span class="pcard-img"><img src="images/rc-car/card.jpg" alt="My custom RC car with its 3D printed chassis" loading="lazy"></span>
+          <span class="pcard-body">
+            <span class="pcard-label">Personal project &middot; Driving</span>
+            <span class="pcard-title">Custom RC Car</span>
+            <span class="pcard-sub">Built from scratch for a Formula RC league idea. Rebuilt as fastened parts, and it drives. Next: a stronger motor shaft adapter.</span>
+            <span class="pcard-more">View More <span aria-hidden="true">&rarr;</span></span>
+          </span>
+        </a>
+        <a class="pcard" href="#now">
+          <span class="pcard-img dark"><img src="images/ap-research/cycloidal.svg" alt="Animated diagram of my 7:1 cycloidal drive" loading="lazy"></span>
+          <span class="pcard-body">
+            <span class="pcard-label">AP Research &middot; In progress</span>
+            <span class="pcard-title">Printed Gearboxes: Cycloidal vs. Planetary</span>
+            <span class="pcard-sub">Two 7:1 reducers, designed and printed the same way, tested on one rig for efficiency, backlash, and noise.</span>
+            <span class="pcard-more">View More <span aria-hidden="true">&rarr;</span></span>
+          </span>
+        </a>
+      </div>
+      <p class="view-all"><a href="projects.html">View All Projects <span aria-hidden="true">&rarr;</span></a></p>
     </div>
   </section>
 
@@ -618,20 +586,23 @@
   <!-- About -->
   <section id="about">
     <div class="wrap">
-      <div class="about-grid">
+      <div class="about-grid with-photo">
+        <figure class="about-photo">
+          <img src="images/site/eli.jpg" alt="Portrait of Eli Castenson" width="800" height="1000" loading="lazy">
+        </figure>
         <div>
           <h2>About me</h2>
           <p>I like building things that <strong>solve real problems</strong>, and I don't stop at a model on a screen. Every project on this site went from a sketch to a part I could hold, break, and improve.</p>
           <p>I'm looking for <strong>internships and project opportunities</strong> where I can keep building, work with a team, and step up when it's needed. Outside of engineering, I play soccer and pickleball.</p>
+          <table class="facts">
+            <tr><th>School</th><td>Indian Hill High School, class of 2027</td></tr>
+            <tr><th>Plan to study</th><td>Mechanical engineering</td></tr>
+            <tr><th>CAD</th><td>Fusion 360</td></tr>
+            <tr><th>Printing</th><td>Bambu Lab X1C; PETG, PETG-CF, TPU, PLA</td></tr>
+            <tr><th>Mechanical</th><td>Suspension and steering geometry, gear trains, BLDC motors and ESCs</td></tr>
+            <tr><th>Clubs</th><td>Engineering Club, Machine Learning Club, Spanish Club, IH Experienceships</td></tr>
+          </table>
         </div>
-        <table class="facts">
-          <tr><th>School</th><td>Indian Hill High School, class of 2027</td></tr>
-          <tr><th>Plan to study</th><td>Mechanical engineering</td></tr>
-          <tr><th>CAD</th><td>Fusion 360</td></tr>
-          <tr><th>Printing</th><td>Bambu Lab X1C; PETG, PETG-CF, TPU, PLA</td></tr>
-          <tr><th>Mechanical</th><td>Suspension and steering geometry, gear trains, BLDC motors and ESCs</td></tr>
-          <tr><th>Clubs</th><td>Engineering Club, Machine Learning Club, Spanish Club, IH Experienceships</td></tr>
-        </table>
       </div>
     </div>
   </section>
